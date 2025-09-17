@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import Header from '@/components/header'
+import Footer from '@/components/footer'
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -22,7 +23,20 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <Header/>
+        <main className="pt-0 pb-8 md:pb-12 space-y-16 md:space-y-24">
+          {children}
+        </main>
+        <a
+          href="https://wa.me/34623598170"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="fixed bottom-4 right-4 bg-secondary-color text-white px-5 py-3 rounded-full shadow-lg z-50"
+          aria-label="Chat with us on Whatsapp"
+        >
+          Chat with us on Whatsapp
+        </a>
+        <Footer/>
       </body>
     </html>
   );
