@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect, useRef } from "react";
+import Link from "next/link";
 
 export default function BodyMain2() {
   const [optionInfo, setOptionInfo] = useState(0);
@@ -28,7 +29,7 @@ export default function BodyMain2() {
       description: "Proven Results, Trusted Partnerships",
       additionalText:
         "Our expert team of UX/UI designers, software developers, and application specialists collaborates to craft innovative, high-quality digital solutions tailored to your needs.",
-      buttonText: "Discover Our Services",
+      buttonText: "Explore how we work!",
       skills: [
         { name: "Branding", percentage: "90%" },
         { name: "Design & Strategy", percentage: "70%" },
@@ -108,26 +109,97 @@ export default function BodyMain2() {
               ))}
             </div>
           )}
-          <button
-            className="group flex items-center gap-2 py-3 px-0 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color"
-            onMouseEnter={(e) => {
-              const arrow = e.currentTarget.querySelector(".arrow");
-              if (arrow) {
-                arrow.classList.remove("opacity-0", "-translate-x-2");
-                arrow.classList.add("opacity-100", "translate-x-0");
-              }
-            }}
-            onMouseLeave={(e) => {
-              const arrow = e.currentTarget.querySelector(".arrow");
-              if (arrow) {
-                arrow.classList.add("opacity-0", "-translate-x-2");
-                arrow.classList.remove("opacity-100", "translate-x-0");
-              }
-            }}
-          >
-            {contentData[optionInfo].buttonText}
-            <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
-          </button>
+          {contentData[optionInfo].buttonText === "Learn About Our Process" ? (
+            <Link href="/process-and-tech">
+              <button
+                className="group flex items-center gap-2 py-3 px-0 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : contentData[optionInfo].buttonText === "Discover Our Services" ? (
+            <Link href="/process-and-tech">
+              <button
+                className="group flex items-center gap-2 py-3 px-0 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : contentData[optionInfo].buttonText === "Explore how we work!" ? (
+            <Link href="/schedule-a-call">
+              <button
+                className="group flex items-center gap-2 py-3 px-0 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : (
+            <button
+              className="group flex items-center gap-2 py-3 px-0 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color"
+              onMouseEnter={(e) => {
+                const arrow = e.currentTarget.querySelector(".arrow");
+                if (arrow) {
+                  arrow.classList.remove("opacity-0", "-translate-x-2");
+                  arrow.classList.add("opacity-100", "translate-x-0");
+                }
+              }}
+              onMouseLeave={(e) => {
+                const arrow = e.currentTarget.querySelector(".arrow");
+                if (arrow) {
+                  arrow.classList.add("opacity-0", "-translate-x-2");
+                  arrow.classList.remove("opacity-100", "translate-x-0");
+                }
+              }}
+            >
+              {contentData[optionInfo].buttonText}
+              <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+            </button>
+          )}
         </div>
       </div>
 
@@ -180,26 +252,97 @@ export default function BodyMain2() {
               ))}
             </div>
           )}
-          <button
-            className="group flex items-center justify-center gap-2 py-3 px-4 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color mx-auto"
-            onMouseEnter={(e) => {
-              const arrow = e.currentTarget.querySelector(".arrow");
-              if (arrow) {
-                arrow.classList.remove("opacity-0", "-translate-x-2");
-                arrow.classList.add("opacity-100", "translate-x-0");
-              }
-            }}
-            onMouseLeave={(e) => {
-              const arrow = e.currentTarget.querySelector(".arrow");
-              if (arrow) {
-                arrow.classList.add("opacity-0", "-translate-x-2");
-                arrow.classList.remove("opacity-100", "translate-x-0");
-              }
-            }}
-          >
-            {contentData[optionInfo].buttonText}
-            <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
-          </button>
+          {contentData[optionInfo].buttonText === "Learn About Our Process" ? (
+            <Link href="/process-and-tech">
+              <button
+                className="group flex items-center justify-center gap-2 py-3 px-4 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color mx-auto"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : contentData[optionInfo].buttonText === "Discover Our Services" ? (
+            <Link href="/process-and-tech">
+              <button
+                className="group flex items-center justify-center gap-2 py-3 px-4 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color mx-auto"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : contentData[optionInfo].buttonText === "Explore how we work!" ? (
+            <Link href="/schedule-a-call">
+              <button
+                className="group flex items-center justify-center gap-2 py-3 px-4 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color mx-auto"
+                onMouseEnter={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.remove("opacity-0", "-translate-x-2");
+                    arrow.classList.add("opacity-100", "translate-x-0");
+                  }
+                }}
+                onMouseLeave={(e) => {
+                  const arrow = e.currentTarget.querySelector(".arrow");
+                  if (arrow) {
+                    arrow.classList.add("opacity-0", "-translate-x-2");
+                    arrow.classList.remove("opacity-100", "translate-x-0");
+                  }
+                }}
+              >
+                {contentData[optionInfo].buttonText}
+                <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+              </button>
+            </Link>
+          ) : (
+            <button
+              className="group flex items-center justify-center gap-2 py-3 px-4 cursor-pointer text-base font-medium transition-all duration-300 ease-in-out text-gray-600 hover:text-secondary-color mx-auto"
+              onMouseEnter={(e) => {
+                const arrow = e.currentTarget.querySelector(".arrow");
+                if (arrow) {
+                  arrow.classList.remove("opacity-0", "-translate-x-2");
+                  arrow.classList.add("opacity-100", "translate-x-0");
+                }
+              }}
+              onMouseLeave={(e) => {
+                const arrow = e.currentTarget.querySelector(".arrow");
+                if (arrow) {
+                  arrow.classList.add("opacity-0", "-translate-x-2");
+                  arrow.classList.remove("opacity-100", "translate-x-0");
+                }
+              }}
+            >
+              {contentData[optionInfo].buttonText}
+              <span className="arrow opacity-0 -translate-x-2 transition-all duration-300 ease-in-out text-sm">→</span>
+            </button>
+          )}
         </div>
       </div>
     </div>

@@ -1,4 +1,6 @@
 
+import Link from "next/link";
+
 export default function Career(){
 
     const jobOpenings = [
@@ -30,7 +32,9 @@ export default function Career(){
                     <div className="px-8 md:px-32 p-4 md:p-6">
                         <h2 className="text-4xl md:text-5xl lg:text-6xl text-secondary-color font-bold break-words">Brilliant Ideas,</h2>
                         <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold break-words">Built by Brilliant People</h2>
-                        <button className="bg-secondary-color text-white px-6 py-3 rounded-2xl mt-6">Open Job Positions</button>
+                        <Link href="/schedule-a-call">
+                            <button className="bg-secondary-color text-white px-6 py-3 rounded-2xl mt-6">Open Job Positions</button>
+                        </Link>
                     </div>
                 </div>
                 

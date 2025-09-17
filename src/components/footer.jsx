@@ -20,13 +20,13 @@ export default function Footer() {
                 <div className="flex flex-col text-gray-400 md:flex-row md:justify-between md:items-start gap-4 md:gap-32">
                     <ol className="space-y-2">
                         <li><Link href="/" aria-label="go to home" className="hover:text-white transition-colors duration-200">Home</Link></li>
-                        <li><button className="hover:text-white transition-colors duration-200">Process</button></li>
-                        <li><button className="hover:text-white transition-colors duration-200">Privacy policy</button></li>
+                        <li><Link href="/process-and-tech" className="hover:text-white transition-colors duration-200">Process</Link></li>
+                        <li><Link href="/career" className="hover:text-white transition-colors duration-200">Privacy policy</Link></li>
                     </ol>
                     <ol className="space-y-2">
-                        <li><button className="hover:text-white transition-colors duration-200">Service</button></li>
-                        <li><button className="hover:text-white transition-colors duration-200">Careers</button></li>
-                        <li><button className="hover:text-white transition-colors duration-200">Contact</button></li>
+                        <li><a href="/process-and-tech#tech" className="hover:text-white transition-colors duration-200">Service</a></li>
+                        <li><Link href="/career" className="hover:text-white transition-colors duration-200">Careers</Link></li>
+                        <li><Link href="/schedule-a-call" className="hover:text-white transition-colors duration-200">Contact</Link></li>
                     </ol>
                 </div>
             </div>

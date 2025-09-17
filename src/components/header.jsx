@@ -46,7 +46,7 @@ export default function Header() {
                 >
                     <ol className="flex flex-col gap-3 px-4 py-4 md:flex-row md:items-center md:gap-8 md:p-0">
                         <li className="text-gray-700 hover:text-secondary-color cursor-pointer"><Link href="/" aria-label="go to home">Home</Link></li>
-                        <li className="text-gray-700 hover:text-secondary-color cursor-pointer"><Link href="/#service" aria-label="go to service">Service</Link></li>
+                        <li className="text-gray-700 hover:text-secondary-color cursor-pointer"><Link href="/process-and-tech#tech" aria-label="go to service">Service</Link></li>
                         <li className="text-gray-700 hover:text-secondary-color cursor-pointer"><Link href="/career" aria-label="go to career">Careers</Link></li>
                         <li className="text-gray-700 hover:text-secondary-color cursor-pointer"><Link href="/process-and-tech" aria-label="go to tech">Tech</Link></li>
                         <li className="text-white hover:text-white cursor-pointer bg-secondary-color rounded-xl px-1 py-1"><Link href="/schedule-a-call" aria-label="go to schedule a call">Schedule a Call</Link> </li>

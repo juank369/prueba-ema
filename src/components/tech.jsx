@@ -1,6 +1,6 @@
 export default function Tech() {
     return (
-        <div className="p-4 px-8 md:p-8 md:px-32 space-y-12 md:space-y-16">
+        <div id="tech" className="p-4 px-8 md:p-8 md:px-32 space-y-12 md:space-y-16">
             <header className="text-center">
                 <h1 className="text-4xl md:text-6xl font-bold">Our <span className="text-secondary-color">Tech Stack</span> & Services</h1>
             </header>

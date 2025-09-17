@@ -2,6 +2,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 
 export default function BodyMain1(){
 
@@ -67,9 +68,35 @@ export default function BodyMain1(){
                     <p className="text-white text-sm sm:text-base md:text-lg lg:text-xl xl:text-2xl mb-3 sm:mb-4 md:mb-6 leading-relaxed opacity-90 drop-shadow-lg">
                         {imageData[imageUploaded].description}
                     </p>
-                    <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
-                        {imageData[imageUploaded].buttonText}
-                    </button>
+                    {imageData[imageUploaded].buttonText === "GET STARTED!" ? (
+                        <Link href="/process-and-tech">
+                            <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                {imageData[imageUploaded].buttonText}
+                            </button>
+                        </Link>
+                    ) : imageData[imageUploaded].buttonText === "EXPLORE SERVICE" ? (
+                        <a href="#service">
+                            <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                {imageData[imageUploaded].buttonText}
+                            </button>
+                        </a>
+                    ) : imageData[imageUploaded].buttonText === "CONTACT US!" ? (
+                        <Link href="/schedule-a-call">
+                            <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                {imageData[imageUploaded].buttonText}
+                            </button>
+                        </Link>
+                    ) : imageData[imageUploaded].buttonText === "Discover Our Services" ? (
+                        <a href="#service">
+                            <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                                {imageData[imageUploaded].buttonText}
+                            </button>
+                        </a>
+                    ) : (
+                        <button className="bg-white text-black font-semibold rounded-full px-4 py-2 sm:px-6 sm:py-3 md:px-8 md:py-4 text-sm sm:text-base md:text-lg hover:bg-gray-200 transition-all duration-300 transform hover:scale-105 shadow-lg">
+                            {imageData[imageUploaded].buttonText}
+                        </button>
+                    )}
                 </div>
             </div>
 
